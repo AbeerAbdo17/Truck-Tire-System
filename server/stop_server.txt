@@ -1,0 +1,4 @@
+\\ لايقاف المهمه في powershell نكت الامر التالي
+
+schtasks /Delete /TN "KianExpensesServer" /F
+
